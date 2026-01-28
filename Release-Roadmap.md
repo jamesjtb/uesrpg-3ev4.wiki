@@ -13,7 +13,7 @@ Finish the migration of compendium content to current system module structures a
 ### 2a. Identify Missing Features
 Add issues for any additional features required for elite advances and other new content throughout the migration.
 
-### 3. Implement Missing Features
+## 3. Implement Missing Features
 Design and implement features identified as blockers to full release.
 
 ## 4. Final Issue Roundup
