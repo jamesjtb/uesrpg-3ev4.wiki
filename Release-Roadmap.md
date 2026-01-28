@@ -5,7 +5,7 @@ This document presents a high-level overview of the remaining steps (as of writi
 Review monolithic and unorganized code structures and apply good development practices to improve the quality of the source code.
 
 ### 1a. Types Documentation
-In the absence of the type safety found in vanilla JavaScript (as opposed to Typescript), enhance the system's source code with JSDoc notation instead.
+In the absence of the type safety found in vanilla JavaScript (as opposed to Typescript), enhance the system's source code with JSDoc notation.
 
 ## 2. Complete Content Migration
 Finish the migration of compendium content to current system module structures and v4 ruleset.
